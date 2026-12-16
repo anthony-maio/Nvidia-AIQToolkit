@@ -33,8 +33,7 @@ dependencies = [
   "openpyxl~=3.1",
   "pkginfo~=1.12",
   "platformdirs~=4.3",
-  # work-around for arize-phoenix==6.1.0 incompatibility with pydantic==2.11.*, remove once we update arize-phoenix
-  "pydantic==2.10.*",
+  "pydantic~=2.11.5",
   "pymilvus~=2.4",
   "PyYAML~=6.0",
   "ragas~=0.2.14",
@@ -63,7 +62,7 @@ llama-index = ["aiqtoolkit-llama-index"]
 mem0ai = ["aiqtoolkit-mem0ai"]
 semantic-kernel = ["aiqtoolkit-semantic-kernel"]
 telemetry = [
-  "arize-phoenix~=6.1",
+  "arize-phoenix~=8.30",
   "opentelemetry-api~=1.2",
   "opentelemetry-sdk~=1.3",
 ]

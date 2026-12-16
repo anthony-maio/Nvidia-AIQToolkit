@@ -45,9 +45,4 @@ async def openai_llama_index(llm_config: OpenAIModelConfig, builder: Builder):
     if ("base_url" in kwargs and kwargs["base_url"] is None):
         del kwargs["base_url"]
 
-    llm = OpenAI(**kwargs)
-
-    # Disable content blocks
-    llm.supports_content_blocks = False
-
-    yield llm
+    yield OpenAI(**kwargs)

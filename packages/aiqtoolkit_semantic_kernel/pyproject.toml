@@ -20,7 +20,7 @@ dependencies = [
   # version when adding a new package. If unsure, default to using `~=` instead of `==`. Does not apply to aiq packages.
   # Keep sorted!!!
   "aiqtoolkit~=1.2",
-  "semantic-kernel~=1.24.0",
+  "semantic-kernel~=1.27.0",
 ]
 requires-python = ">=3.11,<3.13"
 description = "Subpackage for Semantic-Kernel integration in AIQtoolkit"
